@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.18)
 project(GuessingGame C)
 
-set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall -Wextra -O2")
+set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall -Wextra -O0")
 
 add_executable(GuessingGame main.c)
